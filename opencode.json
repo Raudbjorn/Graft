@@ -1,0 +1,13 @@
+{
+  "mcp": {
+    "graft": {
+      "type": "remote",
+      "url": "http://127.0.0.1:8421/mcp",
+      "enabled": true,
+      "oauth": false,
+      "headers": {
+        "Authorization": "Bearer {env:GRAFT_MCP_TOKEN}"
+      }
+    }
+  }
+}
